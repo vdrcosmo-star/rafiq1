@@ -1,0 +1,154 @@
+[
+  {
+    "test": "320/ar/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "320/ar/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "320/ar/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "320/en/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "320/en/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "320/en/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "390/ar/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "390/ar/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "390/ar/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "390/en/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "390/en/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "390/en/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "768/ar/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "768/ar/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "768/ar/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "768/en/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "768/en/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "768/en/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1024/ar/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1024/ar/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1024/ar/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1024/en/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1024/en/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1024/en/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1366/ar/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1366/ar/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1366/ar/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1366/en/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1366/en/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1366/en/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1540/ar/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1540/ar/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1540/ar/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1540/en/1: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1540/en/1.6: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "1540/en/2: True/True/True",
+    "pass": true
+  },
+  {
+    "test": "English preference retained",
+    "pass": true
+  },
+  {
+    "test": "no runtime errors",
+    "pass": true
+  }
+]

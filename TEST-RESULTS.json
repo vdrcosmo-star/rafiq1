@@ -1,0 +1,122 @@
+[
+  {
+    "name": "weekday filtering",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "two alerts same ID/time",
+    "pass": true,
+    "details": "['\\n            💊 حان موعد دوائك\\n            Test A — Alpha — 1 (مع شرب الماء)\\n            \\n              ✔ تناولته\\n              ⏰ ذكّرني بعد 10 دقائق\\n              🔇 إيقاف الرنين\\n             "
+  },
+  {
+    "name": "alert profile names",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "image in list and alert",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "stock warning visible",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "take removes only one alert",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "stock decrement",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "snooze",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "interval filtering",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "interval ICS",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "weekday ICS",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "print thumbnail",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "JSON export",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "JSON restore",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "bad JSON rejected",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "remove photo on save",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "emergency home",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "emergency sign",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "emergency access",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "fingerspelling",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "personal phrase",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "learn mode",
+    "pass": true,
+    "details": ""
+  },
+  {
+    "name": "two language switching",
+    "pass": true,
+    "details": "[('en', 'en', 'ltr'), ('ar', 'ar', 'rtl')]"
+  },
+  {
+    "name": "no runtime errors",
+    "pass": true,
+    "details": "[]"
+  }
+]

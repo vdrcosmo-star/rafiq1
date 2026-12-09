@@ -1,0 +1,230 @@
+[
+  {
+    "test": "no horizontal overflow 320/ar/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/ar/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/ar/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/ar/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/ar/waste",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/en/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/en/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/en/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/en/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 320/en/waste",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/ar/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/ar/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/ar/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/ar/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/ar/waste",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/en/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/en/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/en/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/en/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 390/en/waste",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/ar/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/ar/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/ar/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/ar/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/ar/waste",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/en/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/en/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/en/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/en/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 768/en/waste",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/ar/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/ar/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/ar/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/ar/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/ar/waste",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/en/home",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/en/sign",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/en/access",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/en/meds",
+    "pass": true
+  },
+  {
+    "test": "no horizontal overflow 1366/en/waste",
+    "pass": true
+  },
+  {
+    "test": "simple mode",
+    "pass": true
+  },
+  {
+    "test": "favorite first",
+    "pass": true
+  },
+  {
+    "test": "home opens conversation panel",
+    "pass": true
+  },
+  {
+    "test": "access tabs",
+    "pass": true
+  },
+  {
+    "test": "wizard first step",
+    "pass": true
+  },
+  {
+    "test": "wizard schedule",
+    "pass": true
+  },
+  {
+    "test": "wizard review",
+    "pass": true
+  },
+  {
+    "test": "wizard saved and listed",
+    "pass": true
+  },
+  {
+    "test": "edit reveals form",
+    "pass": true
+  },
+  {
+    "test": "delete with undo available",
+    "pass": true
+  },
+  {
+    "test": "undo restores medication",
+    "pass": true
+  },
+  {
+    "test": "history tab",
+    "pass": true
+  },
+  {
+    "test": "alarm tab",
+    "pass": true
+  },
+  {
+    "test": "global emergency",
+    "pass": true
+  },
+  {
+    "test": "English direction",
+    "pass": true
+  },
+  {
+    "test": "two language choices",
+    "pass": true
+  },
+  {
+    "test": "no runtime errors",
+    "pass": true
+  }
+]
