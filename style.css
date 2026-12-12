@@ -893,3 +893,15 @@ input::file-selector-button{margin-inline-end:.8rem;border:none;border-radius:10
 .l-fb.no { color: var(--bad); }
 
 button,.btn,.chip,.tp-btn,.fav,select{min-height:44px} .fav{min-width:44px} .print-thumb{width:40px;height:40px;object-fit:contain} #a-card-message{overflow-wrap:anywhere} [hidden]{display:none!important}
+
+
+.card-lite{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:1rem 1.15rem;box-shadow:var(--shadow)}
+.footer-contact{max-width:42rem;margin-inline:auto;display:grid;gap:.6rem;text-align:center}
+.footer-contact h2,.doctor-consult h2{margin:0;color:var(--text);font-size:1.2rem}
+.footer-contact p,.doctor-consult p{margin:0;color:var(--muted)}
+.footer-contact-links,.doctor-consult-actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;align-items:center}
+.footer-contact-links a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1rem;border:1px solid var(--border);border-radius:12px;background:var(--surface-2);font-weight:700;text-decoration:none;color:var(--primary)}
+.doctor-consult{margin-block:1rem 1.1rem;display:grid;gap:.65rem}
+.doctor-consult .btn{justify-self:start}
+html[dir=ltr] .doctor-consult .btn{justify-self:start}
+@media (max-width:640px){.footer-contact-links,.doctor-consult-actions{flex-direction:column;align-items:stretch}.footer-contact-links a,.doctor-consult .btn{width:100%;justify-content:center}}

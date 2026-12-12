@@ -1,6 +1,10 @@
 'use strict';
 (() => {
  const $=id=>document.getElementById(id), $$=s=>[...document.querySelectorAll(s)], T=s=>Rafiq.T(s), root=document.documentElement;
+ const contactDialog=$('contact-dialog'),contactOpen=$('contact-open');
+ contactOpen.addEventListener('click',()=>{if(!contactDialog.open)contactDialog.showModal();});
+ $('contact-close').addEventListener('click',()=>contactDialog.close());
+ contactDialog.addEventListener('close',()=>contactOpen.focus());
  const select=(kind,key)=>{ $$(`[data-v9-${kind}]`).forEach(b=>{const active=b.dataset[kind==='med'?'v9Med':'v9Access']===key;b.setAttribute('aria-pressed',String(active));});if(kind==='med')$$('.v9-med-panel').forEach(p=>p.hidden=p.id!=='v9-med-'+key);else $$('.access-grid>.access-card').forEach(p=>p.hidden=p.id!=='access-'+key);};
  let step=0;
  function review(){const el=$('v9-review');el.replaceChildren();for(const [label,val] of [['الاسم',$('m-name').value],['الجرعة',$('m-dose').value],['المواعيد',$('m-times').textContent.trim()],['الشخص',$('profile-select').selectedOptions[0]?.textContent||'']]){const line=document.createElement('div'),b=document.createElement('strong');b.textContent=T(label);const v=document.createElement('span');v.textContent=val||'—';line.append(b,v);el.append(line);}}

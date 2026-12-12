@@ -68,10 +68,11 @@
 <svg aria-hidden="true" class="ic" focusable="false" viewBox="0 0 24 24"><use href="#i-access"></use></svg>
 <span>إعدادات الوصول</span>
 </button>
+<button class="btn btn-outline contact-trigger" id="contact-open" type="button" aria-haspopup="dialog" aria-controls="contact-dialog"><svg aria-hidden="true" class="ic" focusable="false" viewBox="0 0 24 24"><use href="#i-chat"/></svg><span>تواصل معي</span></button>
 <button aria-label="شاشة الطوارئ" class="btn v9-sos" id="v9-emergency" type="button"><svg aria-hidden="true" class="ic" focusable="false" viewBox="0 0 24 24"><use href="#i-sos"></use></svg><span>طوارئ</span></button></div></div>
 </header>
 <!-- تنبيهات عامة (تظهر في أي صفحة) -->
-<div aria-label="تنبيهات الأدوية" class="global-alerts" id="global-alerts"></div>
+<div aria-label="تنبيهات الأدوية" class="global-alerts" id="global-alerts" role="region"></div>
 <div aria-atomic="true" aria-live="polite" class="sr-only" id="live" role="status"></div>
 <main id="main" tabindex="-1">
 <noscript><div class="wrap"><p class="card">يحتاج هذا الموقع إلى تفعيل JavaScript ليعمل.</p></div></noscript>
@@ -313,6 +314,7 @@
 <label class="switch"><input id="t-voice" type="checkbox"/><span>نطق التنبيه بصوت عالٍ</span></label>
 <label class="switch"><input id="t-sound" type="checkbox"/><span>صوت تنبيه</span></label>
 </div>
+<div class="v9-push" hidden id="push-box"><h3 class="h3">التنبيه والتطبيق مغلق</h3><p class="small muted">يصلك إشعار من النظام في موعد كل جرعة حتى لو أغلقت رفيق. يُرسل إلى الخادم أوقات الجرعات وتكرارها فقط، دون أسماء الأدوية.</p><button aria-pressed="false" class="btn" id="push-toggle" type="button"></button><p aria-live="polite" class="small" id="push-status" role="status"></p></div>
 <div class="field two"><div><label for="t-repeat">الفاصل بين تكرار التنبيه</label><select id="t-repeat"><option value="5">5 دقائق</option><option value="10">10 دقائق</option><option value="15">15 دقيقة</option><option value="30">30 دقيقة</option></select></div><div><label for="t-max">عدد التنبيهات التلقائية</label><select id="t-max"><option value="1">مرة واحدة</option><option value="2">مرتان</option><option value="4">4 مرات</option></select></div></div><div class="field two"><div><label for="t-snooze">مدة التأجيل</label><select id="t-snooze"><option value="5">5 دقائق</option><option value="10">10 دقائق</option><option value="15">15 دقيقة</option><option value="30">30 دقيقة</option></select></div><div><label for="t-volume">مستوى صوت التنبيه</label><input id="t-volume" max="100" min="10" step="5" type="range" value="85"/><output for="t-volume" id="t-volume-value">85%</output></div></div><div class="field two"><div><label for="t-tone">نغمة المنبه</label><select id="t-tone"><option value="alarm">منبه واضح ومتكرر</option><option value="chime">جرس هادئ</option><option value="classic">رنين تقليدي</option></select></div><div><label for="t-duration">مدة الرنين في كل مرة</label><select id="t-duration"><option value="15">15 ثانية</option><option value="30">30 ثانية</option><option value="60">60 ثانية</option></select></div></div><label class="switch"><input id="t-vibrate" type="checkbox"/><span>اهتزاز (إن كان الجهاز يدعمه)</span></label>
 <div class="row wrap-row">
 <button class="btn" id="n-perm" type="button">🔔 تفعيل إشعارات المتصفح</button>
@@ -428,15 +430,26 @@
 <button class="btn" id="v9-form-exit" type="button">العودة إلى أدويتي</button></div>
 </form></div>
 <div class="note" role="note"><strong>تنبيه طبي:</strong> هذه الأداة للتذكير فقط وليست بديلًا عن استشارة الطبيب أو الصيدلي.</div>
+<section aria-labelledby="doctor-consult-title" class="doctor-consult card-lite" role="complementary">
+<h2 id="doctor-consult-title">استشارة طبيب</h2>
+<p>إذا احتجت مراجعة طبية أو سؤالًا بخصوص العلاج، يمكنك التواصل مع الطبيب مباشرة.</p>
+<div class="doctor-consult-actions">
+<a class="btn btn-primary" dir="ltr" href="tel:0453322999">0453322999</a>
+</div>
+</section>
 <details class="v9-disclosure v9-story"><summary>عن هذه الأداة</summary><div class="story" data-story="meds"></div></details>
 </div>
 </section>
 </main>
-<footer class="site-footer">
-<div class="wrap">
-<p>رفيق — مساعد الوصول والاستقلالية. لا حسابات. الإملاء الصوتي قد يستخدم خدمة المتصفح الخارجية.</p><a href="#/waste">أدوات إضافية: دليل الفرز وإعادة التدوير</a>
+<dialog id="contact-dialog" aria-labelledby="contact-title" class="contact-dialog">
+<div class="dlg-body">
+<div class="head-row"><h2 id="contact-title">تواصل معي</h2><button class="btn" type="button" id="contact-close">إغلاق</button></div>
+<p>للتواصل والاستفسار عن الموقع أو التطوير:</p>
+<div class="contact-links">
+<a class="contact-option" href="mailto:yassin.hazem2020@gmail.com"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><strong>البريد الإلكتروني</strong><bdi dir="ltr">yassin.hazem2020@gmail.com</bdi></span></a>
+<a class="contact-option" href="https://wa.me/201061787345" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.7a8.5 8.5 0 1 1 16.3-3.8z"/><path d="M8 7.5c-2 2 3 7 5 8s3-1 3-2l-3-1.5-1 1c-1.5-.8-2.5-1.8-3-3l.8-1-1-2z"/></svg><span><strong>واتساب</strong><bdi dir="ltr">01061787345</bdi></span></a>
 </div>
-</footer>
+</div></dialog>
 <!-- شريط تنقل الموبايل -->
 <nav aria-label="التنقل السريع" class="nav-bottom">
 <a data-nav="home" href="#/home"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><use href="#i-home"></use></svg><span>الرئيسية</span></a>
@@ -485,5 +498,6 @@
 <script src="sign.js"></script>
 <script src="access.js"></script>
 <script src="polish.js"></script>
-<dialog aria-labelledby="v9-mode-title" id="v9-mode-dialog"><div class="dlg-body"><div class="head-row"><h2 id="v9-mode-title">طريقة العرض</h2><button class="btn" id="v9-mode-close">إغلاق</button></div><p>اختر الطريقة الأكثر راحة لك. جميع الأدوات تظل متاحة.</p><div class="v9-mode-options"><button class="btn" data-v9-mode="all">الوضع الشامل</button><button class="btn" data-v9-mode="vision">المساعدة البصرية</button><button class="btn" data-v9-mode="hearing">المساعدة السمعية</button><button class="btn" data-v9-mode="simple">الاستخدام المبسط</button></div></div></dialog><script src="v9.js"></script></body>
+<dialog aria-labelledby="v9-mode-title" id="v9-mode-dialog"><div class="dlg-body"><div class="head-row"><h2 id="v9-mode-title">طريقة العرض</h2><button class="btn" id="v9-mode-close">إغلاق</button></div><p>اختر الطريقة الأكثر راحة لك. جميع الأدوات تظل متاحة.</p><div class="v9-mode-options"><button class="btn" data-v9-mode="all">الوضع الشامل</button><button class="btn" data-v9-mode="vision">المساعدة البصرية</button><button class="btn" data-v9-mode="hearing">المساعدة السمعية</button><button class="btn" data-v9-mode="simple">الاستخدام المبسط</button></div></div></dialog><script src="v9.js"></script>
+<script src="push.js"></script></body>
 </html>

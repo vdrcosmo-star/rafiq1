@@ -41,3 +41,22 @@ html{scroll-padding-block-start:1rem;}
 @media(max-width:1120px){.site-header .bar{grid-template-columns:minmax(0,1fr);grid-template-areas:"brand" "controls";gap:9px;width:calc(100% - 24px);}.site-header .header-controls{justify-content:flex-start;}.site-header .header-controls #open-settings span{display:none!important;}.site-header .header-controls #open-settings{width:48px;padding:0;}.site-header .brand-text small{display:block!important;}.site-header .header-controls .v9-sos{flex:0 0 auto;}}
 @media(max-width:380px){.site-header .header-controls{gap:6px;}.site-header .header-controls .v9-sos{padding:8px;}.site-header .header-language{padding:0 4px;}.site-header .header-language .ic{display:none;}}
 @media print{.site-header{display:none!important;}}
+
+.v9-push{margin:1rem 0;padding:1rem;border:1px solid var(--border);border-radius:12px}.v9-push[hidden]{display:none}
+@media (prefers-contrast:more){:root{--border:#000;--muted:#000}a,button,input,select,textarea{outline-width:3px}.card,.v9-push{border-width:2px}}
+
+/* Header contact: responsive, theme-aware, no external icon assets. */
+.site-header .header-controls .contact-trigger{color:var(--primary);border-color:var(--border);max-width:100%;white-space:normal;overflow-wrap:anywhere;}
+.contact-trigger span{min-width:0;}
+.contact-dialog{width:min(35rem,calc(100% - 24px));max-width:100%;max-height:calc(100dvh - 24px);border:1px solid var(--border);border-radius:20px;color:var(--text);background:var(--surface);}
+.contact-dialog .head-row{flex-wrap:wrap;gap:.6rem;}
+.contact-dialog h2{margin:0;overflow-wrap:anywhere;}
+.contact-dialog p{color:var(--muted);margin-block:.65rem 1rem;}
+.contact-links{display:grid;gap:.75rem;}
+.contact-option{display:flex;align-items:center;gap:.8rem;padding:1rem;min-height:64px;border:1px solid var(--border);border-radius:14px;background:var(--surface-2);color:var(--text);text-decoration:none;min-width:0;}
+.contact-option:hover{border-color:var(--primary);background:var(--primary-soft);}
+.contact-option>.ic{color:var(--primary);width:28px;height:28px;flex:0 0 28px;}
+.contact-option>span{display:grid;gap:.2rem;min-width:0;}
+.contact-option bdi{overflow-wrap:anywhere;color:var(--primary);font-size:.95em;text-align:start;}
+@media(min-width:1121px){.site-header .bar{grid-template-columns:minmax(0,1fr) minmax(0,3fr);}}
+@media(max-width:380px){.site-header .header-controls .contact-trigger{flex:1 1 auto;}}
